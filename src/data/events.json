@@ -1,0 +1,44 @@
+[
+  {
+    "id": "naissance", "nomFr": "Naissance", "nomAr": "الولادة", "image": "event-4",
+    "descFr": "Dragées douces et sachets pour accueillir bébé. Couleurs au choix, rose, bleu ou neutre.",
+    "descAr": "دراجي وأكياس لاستقبال المولود. الألوان على اختيارك.",
+    "compositions": ["table", "sachets", "coffrets"]
+  },
+  {
+    "id": "fiancailles", "nomFr": "Fiançailles", "nomAr": "الخطوبة", "image": "event-3",
+    "descFr": "Une belle table sucrée et des plateaux de fruits secs pour recevoir vos proches.",
+    "descAr": "مائدة حلوة وبلاتوات فواكه جافة لاستقبال العائلة.",
+    "compositions": ["table", "plateaux", "coffrets"]
+  },
+  {
+    "id": "mariage", "nomFr": "Mariage", "nomAr": "الزفاف", "image": "event-1",
+    "descFr": "Plateaux d'amandes, de dattes et de sucreries pour vos invités. Quantités sur mesure.",
+    "descAr": "بلاتوات اللوز والتمر والحلويات للضيوف. الكميات حسب الطلب.",
+    "compositions": ["table", "plateaux", "sachets", "coffrets"]
+  },
+  {
+    "id": "reussite", "nomFr": "Réussite aux examens", "nomAr": "النجاح فالامتحانات", "image": "bday-6",
+    "descFr": "Petits sachets et coffrets pour fêter un diplôme ou une belle note.",
+    "descAr": "أكياس وعلب صغيرة للاحتفال بالنجاح.",
+    "compositions": ["sachets", "coffrets"]
+  },
+  {
+    "id": "aid", "nomFr": "Aïd", "nomAr": "العيد", "image": "dried-1",
+    "descFr": "Dattes, fruits secs et sucreries pour recevoir en famille le jour de l'Aïd.",
+    "descAr": "تمر وفواكه جافة وحلويات لاستقبال العائلة فالعيد.",
+    "compositions": ["plateaux", "table", "coffrets"]
+  },
+  {
+    "id": "ramadan", "nomFr": "Ramadan", "nomAr": "رمضان", "image": "event-5",
+    "descFr": "Dattes, fruits secs, sésame et miel pour la table de la rupture du jeûne.",
+    "descAr": "تمر وفواكه جافة وسمسم وعسل لمائدة الفطور.",
+    "compositions": ["plateaux", "coffrets"]
+  },
+  {
+    "id": "achoura", "nomFr": "Achoura", "nomAr": "عاشوراء", "image": "dried-2",
+    "descFr": "Fruits secs et noix pour la tradition d'Achoura, en plateaux ou en sachets.",
+    "descAr": "فواكه جافة ومكسرات لتقاليد عاشوراء، فبلاتوات ولا أكياس.",
+    "compositions": ["plateaux", "sachets"]
+  }
+]

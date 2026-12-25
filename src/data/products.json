@@ -1,0 +1,205 @@
+[
+  {
+    "id": "dattes-medjool", "nomFr": "Dattes Medjool", "nomAr": "تمر مجهول", "categorie": "fruits-secs",
+    "descriptionFr": "Dattes charnues et moelleuses, à croquer ou à servir avec le thé.", "descriptionAr": "تمر طري ولذيذ، للأكل بحال هكذا ولا مع أتاي.",
+    "ingredientsFr": "Dattes.", "ingredientsAr": "تمر.",
+    "prix": { "250": 55, "500": 105, "1000": 200 }, "images": ["dried-4", "dried-1"], "allergenes": [],
+    "occasions": ["ramadan", "aid", "cadeau"], "badge": "popular", "meilleureVente": true, "disponible": true, "exemple": true
+  },
+  {
+    "id": "figues-seches", "nomFr": "Figues sèches", "nomAr": "تين مجفف", "categorie": "fruits-secs",
+    "descriptionFr": "Figues sèches douces, idéales pour les tajines, les gâteaux ou les plateaux.", "descriptionAr": "تين مجفف حلو، مزيان للطاجين والحلويات والبلاتوات.",
+    "ingredientsFr": "Figues.", "ingredientsAr": "تين.",
+    "prix": { "250": 35, "500": 65, "1000": 120 }, "images": ["dried-2", "dried-5"], "allergenes": [],
+    "occasions": ["ramadan", "aid"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "abricots-secs", "nomFr": "Abricots secs", "nomAr": "مشماش مجفف", "categorie": "fruits-secs",
+    "descriptionFr": "Abricots secs moelleux, au goût sucré et légèrement acidulé.", "descriptionAr": "مشماش مجفف طري، بطعم حلو وشوية حامض.",
+    "ingredientsFr": "Abricots.", "ingredientsAr": "مشماش.",
+    "prix": { "250": 40, "500": 75, "1000": 140 }, "images": ["dried-3", "dried-5"], "allergenes": [],
+    "occasions": ["ramadan", "cadeau"], "badge": "new", "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "raisins-secs", "nomFr": "Raisins secs", "nomAr": "زبيب", "categorie": "fruits-secs",
+    "descriptionFr": "Raisins secs pour la pâtisserie, les salades de riz et les mélanges.", "descriptionAr": "زبيب للحلويات والمخاليط وأطباق الرز.",
+    "ingredientsFr": "Raisins.", "ingredientsAr": "عنب.",
+    "prix": { "250": 25, "500": 45, "1000": 85 }, "images": ["dried-3"], "allergenes": [],
+    "occasions": ["anniversaire"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "pruneaux", "nomFr": "Pruneaux", "nomAr": "برقوق مجفف", "categorie": "fruits-secs",
+    "descriptionFr": "Pruneaux tendres, parfaits pour les tajines sucrés-salés.", "descriptionAr": "برقوق طري، مناسب للطاجين الحلو والمالح.",
+    "ingredientsFr": "Prunes.", "ingredientsAr": "برقوق.",
+    "prix": { "250": 35, "500": 65, "1000": 120 }, "images": ["dried-5"], "allergenes": [],
+    "occasions": ["ramadan", "aid"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "mangue-sechee", "nomFr": "Mangue séchée", "nomAr": "مانجو مجففة", "categorie": "fruits-secs",
+    "descriptionFr": "Tranches de mangue séchée, souples et parfumées.", "descriptionAr": "شرائح مانجو مجففة، طرية وبريحة زوينة.",
+    "ingredientsFr": "Mangue. À confirmer avec le fournisseur.", "ingredientsAr": "مانجو. كيتأكد مع المورد.",
+    "prix": { "250": 50, "500": 95, "1000": 180 }, "images": ["dried-1", "dried-3"], "allergenes": [],
+    "occasions": ["cadeau"], "badge": "new", "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "amandes-grillees", "nomFr": "Amandes grillées", "nomAr": "لوز محمص", "categorie": "fruits-a-coque",
+    "descriptionFr": "Amandes bien dorées et croquantes. Parfaites pour grignoter ou pour vos gâteaux.", "descriptionAr": "لوز محمص ومقرمش. للتنقيش ولا للحلويات.",
+    "ingredientsFr": "Amandes.", "ingredientsAr": "لوز.",
+    "prix": { "250": 45, "500": 85, "1000": 160 }, "images": ["nuts-1", "nuts-2"], "allergenes": ["nuts"],
+    "occasions": ["anniversaire", "mariage", "aid"], "badge": "popular", "meilleureVente": true, "disponible": true, "exemple": true
+  },
+  {
+    "id": "amandes-effilees", "nomFr": "Amandes effilées", "nomAr": "لوز مقطع شرائح", "categorie": "fruits-a-coque",
+    "descriptionFr": "Fines lamelles d'amande pour décorer gâteaux, entremets et gâteaux marocains.", "descriptionAr": "شرائح رقيقة من اللوز لتزيين الحلويات.",
+    "ingredientsFr": "Amandes.", "ingredientsAr": "لوز.",
+    "prix": { "250": 48, "500": 90, "1000": 170 }, "images": ["nuts-3"], "allergenes": ["nuts"],
+    "occasions": ["mariage", "naissance"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "amandes-poudre", "nomFr": "Amandes en poudre", "nomAr": "مسحوق اللوز", "categorie": "fruits-a-coque",
+    "descriptionFr": "Poudre d'amande fine pour macarons, fondants et gâteaux traditionnels.", "descriptionAr": "مسحوق لوز ناعم للحلويات التقليدية والعصرية.",
+    "ingredientsFr": "Amandes.", "ingredientsAr": "لوز.",
+    "prix": { "250": 50, "500": 95, "1000": 180 }, "images": ["nuts-3", "nuts-1"], "allergenes": ["nuts"],
+    "occasions": ["mariage"], "badge": "soldout", "meilleureVente": false, "disponible": false, "exemple": true
+  },
+  {
+    "id": "noix", "nomFr": "Noix", "nomAr": "كركاع", "categorie": "fruits-a-coque",
+    "descriptionFr": "Cerneaux de noix pour les gâteaux, les salades et le grignotage.", "descriptionAr": "كركاع للحلويات والسلطات والتنقيش.",
+    "ingredientsFr": "Noix.", "ingredientsAr": "كركاع.",
+    "prix": { "250": 45, "500": 85, "1000": 160 }, "images": ["nuts-5"], "allergenes": ["nuts"],
+    "occasions": ["aid", "cadeau"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "pistaches", "nomFr": "Pistaches", "nomAr": "فستق حلبي", "categorie": "fruits-a-coque",
+    "descriptionFr": "Pistaches décortiquées, belle couleur verte. Parfaites pour décorer.", "descriptionAr": "فستق حلبي مقشر بلون أخضر زوين. مناسب للتزيين.",
+    "ingredientsFr": "Pistaches.", "ingredientsAr": "فستق حلبي.",
+    "prix": { "250": 70, "500": 135, "1000": 260 }, "images": ["nuts-6", "nuts-2"], "allergenes": ["nuts"],
+    "occasions": ["mariage", "cadeau", "aid"], "badge": "popular", "meilleureVente": true, "disponible": true, "exemple": true
+  },
+  {
+    "id": "noix-de-cajou", "nomFr": "Noix de cajou", "nomAr": "كاجو", "categorie": "fruits-a-coque",
+    "descriptionFr": "Noix de cajou tendres et gourmandes, nature ou grillées.", "descriptionAr": "كاجو طري ولذيذ.",
+    "ingredientsFr": "Noix de cajou.", "ingredientsAr": "كاجو.",
+    "prix": { "250": 60, "500": 115, "1000": 220 }, "images": ["nuts-2", "nuts-6"], "allergenes": ["nuts"],
+    "occasions": ["cadeau", "anniversaire"], "badge": null, "meilleureVente": true, "disponible": true, "exemple": true
+  },
+  {
+    "id": "noisettes", "nomFr": "Noisettes", "nomAr": "بندق", "categorie": "fruits-a-coque",
+    "descriptionFr": "Noisettes entières au bon goût de noisette, pour le chocolat et la pâtisserie.", "descriptionAr": "بندق كامل للشوكولا والحلويات.",
+    "ingredientsFr": "Noisettes.", "ingredientsAr": "بندق.",
+    "prix": { "250": 55, "500": 105, "1000": 200 }, "images": ["nuts-3", "nuts-5"], "allergenes": ["nuts"],
+    "occasions": ["anniversaire"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "cacahuetes-grillees", "nomFr": "Cacahuètes grillées", "nomAr": "كاوكاو محمص", "categorie": "fruits-a-coque",
+    "descriptionFr": "Cacahuètes grillées, croquantes, pour l'apéritif ou les fêtes d'enfants.", "descriptionAr": "كاوكاو محمص ومقرمش للضيافة وحفلات الأطفال.",
+    "ingredientsFr": "Cacahuètes.", "ingredientsAr": "كاوكاو.",
+    "prix": { "250": 20, "500": 36, "1000": 65 }, "images": ["nuts-4", "nuts-3"], "allergenes": ["peanuts"],
+    "occasions": ["anniversaire"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "melange-festif", "nomFr": "Mélange festif sucré-salé", "nomAr": "خليط المناسبات حلو ومالح", "categorie": "fruits-a-coque",
+    "descriptionFr": "Un mélange de fruits à coque et de fruits secs, prêt à mettre dans vos bols de fête.", "descriptionAr": "خليط من المكسرات والفواكه الجافة، واجد لوضعه فالأطباق.",
+    "ingredientsFr": "Noix, amandes, noisettes, raisins secs… Composition à compléter.", "ingredientsAr": "كركاع، لوز، بندق، زبيب… التركيبة غادي تتكمل.",
+    "prix": { "250": 50, "500": 95, "1000": 180 }, "images": ["hero2", "nuts-4"], "allergenes": ["nuts", "peanuts"],
+    "occasions": ["anniversaire", "mariage", "naissance", "aid"], "badge": "new", "meilleureVente": true, "disponible": true, "exemple": true
+  },
+  {
+    "id": "dragees-pastel", "nomFr": "Dragées pastel", "nomAr": "دراجي بألوان باستيل", "categorie": "sucreries",
+    "descriptionFr": "Dragées aux douces couleurs pastel pour la table sucrée et les sachets d'invités.", "descriptionAr": "دراجي بألوان هادئة للمائدة الحلوة وأكياس الضيوف.",
+    "ingredientsFr": "À compléter selon le produit (souvent des amandes).", "ingredientsAr": "غادي تتكمل حسب المنتج (غالبا لوز).",
+    "prix": { "250": 35, "500": 65, "1000": 120 }, "images": ["sweets-1", "sweets-4"], "allergenes": ["nuts"],
+    "occasions": ["naissance", "mariage", "anniversaire"], "badge": "popular", "meilleureVente": true, "disponible": true, "exemple": true
+  },
+  {
+    "id": "guimauves", "nomFr": "Guimauves colorées", "nomAr": "مارشميلو ملون", "categorie": "sucreries",
+    "descriptionFr": "Guimauves moelleuses aux couleurs vives, adorées des enfants.", "descriptionAr": "مارشميلو طري بألوان زاهية، كيحبوه الأطفال.",
+    "ingredientsFr": "À compléter.", "ingredientsAr": "غادي تتكمل.",
+    "prix": { "250": 25, "500": 45, "1000": 85 }, "images": ["sweets-2", "sweets-5"], "allergenes": [],
+    "occasions": ["anniversaire"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "nougat", "nomFr": "Nougat aux fruits secs", "nomAr": "نوغا بالمكسرات", "categorie": "sucreries",
+    "descriptionFr": "Nougat tendre et gourmand, à offrir ou à partager.", "descriptionAr": "نوغا طرية ولذيذة، للهدية ولا للتقاسم.",
+    "ingredientsFr": "À compléter selon le produit.", "ingredientsAr": "غادي تتكمل حسب المنتج.",
+    "prix": { "250": 40, "500": 75, "1000": 140 }, "images": ["sweets-3", "sweets-6"], "allergenes": ["nuts", "sesame"],
+    "occasions": ["aid", "cadeau"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "chocolats-assortis", "nomFr": "Chocolats assortis", "nomAr": "شوكولا مشكلة", "categorie": "sucreries",
+    "descriptionFr": "Assortiment de chocolats pour les petits cadeaux et les tables de fête.", "descriptionAr": "تشكيلة شوكولا للهدايا الصغيرة وموائد الحفلات.",
+    "ingredientsFr": "À compléter selon l'assortiment.", "ingredientsAr": "غادي تتكمل حسب التشكيلة.",
+    "prix": { "250": 60, "500": 115, "1000": 220 }, "images": ["sweets-6", "sweets-1"], "allergenes": ["milk", "nuts", "soy"],
+    "occasions": ["cadeau", "anniversaire", "naissance"], "badge": "popular", "meilleureVente": true, "disponible": true, "exemple": true
+  },
+  {
+    "id": "pate-damande", "nomFr": "Pâte d'amande", "nomAr": "معجون اللوز", "categorie": "patisserie",
+    "descriptionFr": "Pâte d'amande souple pour modeler, couvrir ou fourrer vos gâteaux.", "descriptionAr": "معجون لوز مرن للتشكيل والتغطية والحشو.",
+    "ingredientsFr": "Amandes, sucre. À compléter.", "ingredientsAr": "لوز، سكر. غادي تتكمل.",
+    "prix": { "250": 45, "500": 85, "1000": 160 }, "images": ["baking-3", "nuts-3"], "allergenes": ["nuts"],
+    "occasions": ["mariage", "anniversaire"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "pepites-chocolat", "nomFr": "Pépites de chocolat", "nomAr": "حبيبات الشوكولا", "categorie": "patisserie",
+    "descriptionFr": "Pépites qui gardent leur forme à la cuisson. Pour cookies, cakes et muffins.", "descriptionAr": "حبيبات شوكولا للكوكيز والكيك والمافن.",
+    "ingredientsFr": "À compléter.", "ingredientsAr": "غادي تتكمل.",
+    "prix": { "250": 30, "500": 55, "1000": 100 }, "images": ["baking-2", "baking-4"], "allergenes": ["milk", "soy"],
+    "occasions": ["anniversaire"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "vermicelles-perles", "nomFr": "Vermicelles et perles en sucre", "nomAr": "فيرميشيل ولؤلؤ السكر", "categorie": "patisserie",
+    "descriptionFr": "Décors colorés pour gâteaux, cupcakes et biscuits.", "descriptionAr": "زينة ملونة للكيك والكوب كيك والبسكويت.",
+    "ingredientsFr": "Sucre, colorants. À compléter.", "ingredientsAr": "سكر، ملونات. غادي تتكمل.",
+    "prix": { "250": 20, "500": 35, "1000": 65 }, "images": ["baking-1", "sweets-4"], "allergenes": ["gluten"],
+    "occasions": ["anniversaire", "naissance"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "sesame-grille", "nomFr": "Sésame grillé", "nomAr": "سمسم محمص", "categorie": "patisserie",
+    "descriptionFr": "Sésame grillé pour le sellou, les gâteaux et les pains.", "descriptionAr": "سمسم محمص للسلو والحلويات والخبز.",
+    "ingredientsFr": "Sésame.", "ingredientsAr": "سمسم.",
+    "prix": { "250": 15, "500": 28, "1000": 50 }, "images": ["baking-3"], "allergenes": ["sesame"],
+    "occasions": ["ramadan", "naissance"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "miel", "nomFr": "Miel", "nomAr": "عسل", "categorie": "patisserie",
+    "descriptionFr": "Miel pour les msemens, les chebakias et vos desserts. Origine à préciser.", "descriptionAr": "عسل للمسمن والشباكية والحلويات. الأصل غادي يتحدد.",
+    "ingredientsFr": "Miel. Origine à compléter.", "ingredientsAr": "عسل. الأصل غادي يتكمل.",
+    "prix": { "250": 50, "500": 95, "1000": 180 }, "images": ["baking-1"], "allergenes": [],
+    "occasions": ["ramadan", "cadeau"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "bougies-anniversaire", "nomFr": "Bougies d'anniversaire", "nomAr": "شموع عيد الميلاد", "categorie": "anniversaires", "unite": "piece",
+    "descriptionFr": "Bougies colorées pour le gâteau. Lots de 10 ou de 24.", "descriptionAr": "شموع ملونة للكيك. علب ديال 10 ولا 24.",
+    "ingredientsFr": "Cire et mèche.", "ingredientsAr": "شمع وفتيل.",
+    "prix": { "10": 15, "24": 30 }, "images": ["bday-2", "bday-5"], "allergenes": [],
+    "occasions": ["anniversaire"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "ballons-pastel", "nomFr": "Ballons pastel", "nomAr": "بالونات بألوان باستيل", "categorie": "anniversaires", "unite": "piece",
+    "descriptionFr": "Ballons en couleurs douces pour une décoration élégante.", "descriptionAr": "بالونات بألوان هادئة لديكور أنيق.",
+    "ingredientsFr": "Latex. Ne convient pas aux jeunes enfants sans surveillance.", "ingredientsAr": "لاتكس. ما كيناسبش الأطفال الصغار بلا مراقبة.",
+    "prix": { "10": 25, "30": 65 }, "images": ["bday-4", "bday-3"], "allergenes": [],
+    "occasions": ["anniversaire", "naissance"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "sachets-surprise", "nomFr": "Sachets surprise", "nomAr": "أكياس مفاجآت", "categorie": "anniversaires", "unite": "piece",
+    "descriptionFr": "Sachets garnis de bonbons et de petites surprises pour vos invités.", "descriptionAr": "أكياس معمرة بالحلويات ومفاجآت صغيرة للضيوف.",
+    "ingredientsFr": "Composition selon la commande.", "ingredientsAr": "التركيبة حسب الطلب.",
+    "prix": { "10": 50, "20": 95 }, "images": ["bday-6", "sweets-4"], "allergenes": ["nuts", "milk"],
+    "occasions": ["anniversaire", "naissance"], "badge": "new", "meilleureVente": false, "disponible": true, "exemple": true
+  },
+  {
+    "id": "coffret-anniversaire-moyen", "nomFr": "Coffret anniversaire moyen", "nomAr": "علبة عيد ميلاد وسط", "categorie": "coffrets", "unite": "piece",
+    "descriptionFr": "Un coffret garni de sucreries, de fruits à coque et de petites décorations de fête.", "descriptionAr": "علبة فيها حلويات ومكسرات وزينة صغيرة للحفلة.",
+    "ingredientsFr": "Composition à définir.", "ingredientsAr": "التركيبة غادي تتحدد.",
+    "prix": { "1": 180 }, "images": ["gift-1", "gift-4"], "allergenes": ["nuts", "milk", "gluten"],
+    "occasions": ["anniversaire", "cadeau"], "badge": "popular", "meilleureVente": true, "disponible": true, "exemple": true
+  },
+  {
+    "id": "coffret-dattes-amandes", "nomFr": "Coffret dattes et amandes", "nomAr": "علبة تمر ولوز", "categorie": "coffrets", "unite": "piece",
+    "descriptionFr": "Dattes et amandes dans un joli coffret, pour offrir ou pour recevoir.", "descriptionAr": "تمر ولوز فعلبة زوينة، للهدية ولا للضيافة.",
+    "ingredientsFr": "Dattes, amandes.", "ingredientsAr": "تمر، لوز.",
+    "prix": { "1": 150 }, "images": ["gift-3", "gift-2"], "allergenes": ["nuts"],
+    "occasions": ["ramadan", "aid", "cadeau", "mariage"], "badge": null, "meilleureVente": false, "disponible": true, "exemple": true
+  }
+]

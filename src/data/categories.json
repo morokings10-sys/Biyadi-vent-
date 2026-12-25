@@ -1,0 +1,37 @@
+[
+  {
+    "id": "fruits-secs", "nomFr": "Fruits secs", "nomAr": "الفواكه الجافة", "accent": "caramel", "visible": true, "image": "dried-3", "target": "shop",
+    "descFr": "Dattes, figues sèches, abricots secs, raisins secs, pruneaux, cranberries, mangue et ananas séchés.",
+    "descAr": "تمر، تين مجفف، مشماش، زبيب، برقوق، كرانبيري، مانجو وأناناس مجففين."
+  },
+  {
+    "id": "fruits-a-coque", "nomFr": "Fruits à coque", "nomAr": "المكسرات", "accent": "pistachio", "visible": true, "image": "nuts-2", "target": "shop",
+    "descFr": "Amandes (crues, grillées, effilées, en poudre), noix, noisettes, pistaches, noix de cajou, cacahuètes et mélanges.",
+    "descAr": "لوز (نيئ، محمص، شرائح، مطحون)، كركاع، بندق، فستق، كاجو، كاوكاو وخلطات."
+  },
+  {
+    "id": "sucreries", "nomFr": "Sucreries", "nomAr": "الحلويات والسكريات", "accent": "dragee", "visible": true, "image": "sweets-2", "target": "shop",
+    "descFr": "Bonbons, dragées, chocolats, guimauves, nougat et sucettes.",
+    "descAr": "بونبون، دراجي، شوكولا، مارشميلو، نوغا ولوليبوب."
+  },
+  {
+    "id": "patisserie", "nomFr": "Composants de pâtisserie", "nomAr": "مستلزمات الحلويات", "accent": "caramel", "visible": true, "image": "baking-1", "target": "shop",
+    "descFr": "Pâte d'amande, chocolat à fondre, pépites, vermicelles, perles en sucre, noix de coco, sésame, miel, arômes, colorants, caissettes.",
+    "descAr": "معجون اللوز، شوكولا للذوبان، حبيبات، فيرميشيل، لؤلؤ السكر، جوز الهند، سمسم، عسل، نكهات، ملونات وكبسولات."
+  },
+  {
+    "id": "anniversaires", "nomFr": "Anniversaires", "nomAr": "أعياد الميلاد", "accent": "dragee", "visible": true, "image": "bday-1", "target": "shop",
+    "descFr": "Bougies, ballons, décorations de gâteau, vaisselle de fête et sachets surprise.",
+    "descAr": "شموع، بالونات، زينة الكيك، أواني الحفلات وأكياس المفاجآت."
+  },
+  {
+    "id": "evenements", "nomFr": "Événements", "nomAr": "المناسبات", "accent": "dragee", "visible": true, "image": "event-2", "target": "evenements",
+    "descFr": "Naissance, fiançailles, mariage, réussite aux examens, Aïd, Ramadan et Achoura.",
+    "descAr": "الولادة، الخطوبة، الزفاف، النجاح فالامتحانات، العيد، رمضان وعاشوراء."
+  },
+  {
+    "id": "coffrets", "nomFr": "Coffrets cadeaux", "nomAr": "علب الهدايا", "accent": "caramel", "visible": true, "image": "gift-2", "target": "shop",
+    "descFr": "Des coffrets prêts à offrir, ou composés selon vos envies.",
+    "descAr": "علب جاهزة للإهداء، ولا مركبة حسب ذوقكم."
+  }
+]
