@@ -5,17 +5,21 @@ import { useLang } from "@/i18n/LangContext";
 import { Reveal } from "./Reveal";
 import { SectionHead } from "./SectionHead";
 
-/** 9 images locales. Remplacez les fichiers de src/assets/images (ou changez les clés ci-dessous) par vos propres photos. */
-const photos: { key: string; fr: string; ar: string }[] = [
-  { key: "hero2", fr: "Bols de fruits secs et de noix", ar: "أطباق فواكه جافة ومكسرات" },
-  { key: "bday-2", fr: "Bougies d'anniversaire colorées", ar: "شموع عيد ميلاد ملونة" },
-  { key: "sweets-3", fr: "Noix caramélisées sur un plateau", ar: "مكسرات بالكراميل فطبق" },
-  { key: "gift-3", fr: "Coffret cadeau garni de douceurs", ar: "علبة هدية معمرة بالحلويات" },
-  { key: "dried-4", fr: "Dattes, figues et pistaches", ar: "تمر وتين وفستق" },
-  { key: "event-3", fr: "Table sucrée d'événement", ar: "مائدة حلوة لمناسبة" },
-  { key: "sweets-5", fr: "Guimauves colorées", ar: "مارشميلو ملون" },
-  { key: "nuts-6", fr: "Mélange de fruits à coque", ar: "خليط مكسرات" },
-  { key: "baking-1", fr: "Décors et pépites pour pâtisserie", ar: "زينة وحبيبات للحلويات" },
+/** Photos réelles de la page Instagram @biyadi.event (fichiers ig-*.webp dans src/assets/images).
+ *  Chaque photo ouvre le post Instagram d'origine. */
+const photos: { key: string; href: string; fr: string; ar: string }[] = [
+  { key: "ig-ferrero-box", href: "https://www.instagram.com/p/CaBNNw6s3pZ/", fr: "Coffret de chocolats et fleurs", ar: "علبة شوكولاتة وورد" },
+  { key: "ig-mixed-nuts", href: "https://www.instagram.com/p/CervoOeDbiB/", fr: "Mélange d'amandes, noisettes et noix", ar: "خليط لوز وبندق وجوز" },
+  { key: "ig-dates-plate", href: "https://www.instagram.com/p/CdNAyawjIQA/", fr: "Plateau de dattes fourrées pour mariage", ar: "طبق تمر محشي للزواج" },
+  { key: "ig-chocolates-display", href: "https://www.instagram.com/p/CsSUiKbo0Zb/", fr: "Présentoir de chocolats dorés en boutique", ar: "عرض شوكولاتة ذهبية فالمحل" },
+  { key: "ig-shop", href: "https://www.instagram.com/p/CfDIcDDoNz7/", fr: "La boutique Chez Biyadi à Tanger", ar: "محل Chez Biyadi فطنجة" },
+  { key: "ig-brand-card", href: "https://www.instagram.com/p/CWekf7vIWVr/", fr: "Chez Biyadi — fruits secs, mariage et anniversaires", ar: "Chez Biyadi — فواكه جافة، زواج وأعياد ميلاد" },
+  { key: "ig-dates", href: "https://www.instagram.com/p/CerWrKbjBr5/", fr: "Dattes premium", ar: "تمر ممتاز" },
+  { key: "ig-almonds-wood", href: "https://www.instagram.com/p/CfnIIUfDTRa/", fr: "Amandes premium", ar: "لوز ممتاز" },
+  { key: "ig-raisins", href: "https://www.instagram.com/p/Cerwe8TDqjB/", fr: "Raisins secs", ar: "زبيب" },
+  { key: "ig-cones-plate", href: "https://www.instagram.com/p/CfROjdgDRub/", fr: "Plateau de cornets dorés pour événements", ar: "طبق مخاريط ذهبية للمناسبات" },
+  { key: "ig-chocolate-tray", href: "https://www.instagram.com/p/CZ8AwLRD_z9/", fr: "Plateau de chocolats et roses à Tanger", ar: "طبق شوكولاتة وورد فطنجة" },
+  { key: "ig-milka-gift", href: "https://www.instagram.com/p/CYMd6TzjStF/", fr: "Idée cadeau chocolat", ar: "فكرة هدية شوكولاتة" },
 ];
 
 export function Gallery() {
@@ -29,7 +33,7 @@ export function Gallery() {
             {photos.map((p) => (
               <li key={p.key}>
                 <a
-                  href={siteConfig.instagramUrl}
+                  href={p.href}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="zoom-host group relative block aspect-square overflow-hidden rounded-xl sm:rounded-2xl"
