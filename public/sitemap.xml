@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Remplacez VOTRE-DOMAINE.ma par l'adresse réelle du site -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://VOTRE-DOMAINE.ma/</loc></url>
-  <url><loc>https://VOTRE-DOMAINE.ma/#/boutique</loc></url>
-  <url><loc>https://VOTRE-DOMAINE.ma/#/panier</loc></url>
+  <url><loc>https://biyadi-vent.vercel.app/</loc></url>
+  <url><loc>https://biyadi-vent.vercel.app/#/boutique</loc></url>
+  <url><loc>https://biyadi-vent.vercel.app/#/panier</loc></url>
 </urlset>

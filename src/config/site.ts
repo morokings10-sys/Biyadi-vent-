@@ -13,7 +13,7 @@ export const siteConfig = {
   name: "Biyadi Event",
 
   /** Adresse du site une fois en ligne, ex. "https://www.biyadi-event.ma" (sert au SEO) */
-  siteUrl: "",
+  siteUrl: "https://biyadi-vent.vercel.app",
 
   /** WhatsApp au format international SANS + ni espaces. Ex. Maroc : "212612345678" */
   whatsapp: "",

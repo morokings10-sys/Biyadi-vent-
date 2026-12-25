@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Remplacez par l'adresse réelle du site une fois en ligne
-Sitemap: https://VOTRE-DOMAINE.ma/sitemap.xml
+Sitemap: https://biyadi-vent.vercel.app/sitemap.xml
