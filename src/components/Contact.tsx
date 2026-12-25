@@ -31,7 +31,16 @@ export function Contact() {
                 <span className={ico}><Phone size={20} /></span>
                 <div>
                   <p className="font-bold">{t("contact.phone")}</p>
-                  {siteConfig.phone ? (
+                  {siteConfig.extraPhones?.length ? (
+                    <div className="space-y-1">
+                      {siteConfig.extraPhones.map((p) => (
+                        <p key={p.tel}>
+                          <span className="text-cocoa/60">{p.label} : </span>
+                          <a href={p.wa ? waUrl(t("wa.hello")) : `tel:${p.tel}`} target={p.wa ? "_blank" : undefined} rel={p.wa ? "noopener noreferrer" : undefined} className="text-caramel-dark underline" dir="ltr">{p.display}</a>
+                        </p>
+                      ))}
+                    </div>
+                  ) : siteConfig.phone ? (
                     <a href={`tel:${siteConfig.phone.replace(/\s/g, "")}`} className="text-caramel-dark underline" dir="ltr">{siteConfig.phone}</a>
                   ) : (
                     <p className="text-cocoa/70">{todo}</p>

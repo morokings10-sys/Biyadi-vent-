@@ -16,16 +16,22 @@ export const siteConfig = {
   siteUrl: "https://biyadi-vent.vercel.app",
 
   /** WhatsApp au format international SANS + ni espaces. Ex. Maroc : "212612345678" */
-  whatsapp: "",
+  whatsapp: "212631835517",
   /** Téléphone affiché, ex. "+212 6 12 34 56 78" */
-  phone: "",
+  phone: "05 31 08 01 89",
+  /** Autres numéros affichés dans la section contact (carte de visite) */
+  extraPhones: [
+    { label: "WhatsApp", display: "06 31 83 55 17", tel: "+212631835517", wa: true },
+    { label: "Téléphone", display: "05 31 08 01 89", tel: "+212531080189" },
+    { label: "Mobile", display: "06 68 15 77 68", tel: "+212668157768" },
+  ] as { label: string; display: string; tel: string; wa?: boolean }[],
   email: "",
-  city: "",
-  address: { fr: "", ar: "" } as Bi,
+  city: "Tanger",
+  address: { fr: "Fendaq Zraa, Avenue Italie - Tanger", ar: "فندق الزرعة، شارع إيطاليا - طنجة" } as Bi,
   /** Une ligne par jour ou plage d'horaires. Ex. { fr: "Lundi – Samedi : 9h – 20h", ar: "الإثنين – السبت : 9 – 20" } */
   hours: [] as Bi[],
   /** Lien d'intégration Google Maps (Partager > Intégrer une carte > copier le src="…") */
-  mapEmbedUrl: "",
+  mapEmbedUrl: "https://www.google.com/maps?q=Fendaq+Zraa+Avenue+Italie+Tanger&output=embed",
 
   instagramUrl: "https://www.instagram.com/biyadi.event/",
   instagramHandle: "@biyadi.event",
